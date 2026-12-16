@@ -7,8 +7,8 @@ The entry is a single wholesome line, at most 160 characters, written to
 import os
 
 ENTRY = (
-    "In 2030, buses run on old cooking oil, and every stop on Route 9 "
-    "smells faintly of fries."
+    "In 2030, every park bench will post its temperature, and the shady "
+    "one will need a waiting list."
 )
 
 
